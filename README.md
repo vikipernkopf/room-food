@@ -21,4 +21,4 @@ of.
 - Automatic grocery shopping list
 
 ## Access
-- Website previously hosted on Render.com at https://roomfood.onrender.com
+- Website was previously hosted on Render.com at https://roomfood.onrender.com
